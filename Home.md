@@ -18,10 +18,8 @@ The Transform Recorder module is part of the [Perk Tutor](https://github.com/Per
 <TransformRecorderLog>
   <log DeviceName="Name_Of_Tracked_Tool" TimeStampNSec="??" TimeStampSec="??" transform="?? ... ??" type="transform" />
   ...
-  <log DeviceName="Name_Of_Tracked_Tool" TimeStampNSec="??" TimeStampSec="??" transform="?? ... ??" type="transform" />
   <log TimeStampSec="??" TimeStampNSec="??" type="message" message="Name_Of_Message_1" />
   ...
-  <log TimeStampSec="??" TimeStampNSec="??" type="message" message="Name_Of_Message_M" />
 </TransformRecorderLog>
 ```
 Note: The string "??" is used to represent a number.
