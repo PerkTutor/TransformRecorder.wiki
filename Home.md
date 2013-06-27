@@ -1,4 +1,3 @@
-# Transform Recorder
 
 The Transform Recorder module is part of the [Perk Tutor](https://github.com/PerkTutor/PerkTutor/wiki) extension. The purpose of the Transform Recorder module is to record and save tool trajectories associated with needle-based interventions.
 
