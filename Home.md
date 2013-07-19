@@ -1,6 +1,7 @@
 The Transform Recorder module is part of the [Perk Tutor](https://github.com/PerkTutor/PerkTutor/wiki) extension. The purpose of the Transform Recorder module is to record and save tool trajectories associated with needle-based interventions.
 
 ### To record a tracked procedure:
+1. Create a new transform buffer to record to using the "Buffer" combo box.
 1. Select the transforms to record using the "Transform Selection(s)" combo box.
 1. To begin recording the transforms, press the "Start" button. The status will change from "Waiting" to "Recording" if the transform recording has been successfully started.
 1. To stop recording the transfroms, press the "Stop" button. The status will change from "Recording" to "Waiting" if the transform recording has been successfully stopped.
