@@ -1,0 +1,13 @@
+### To record a tracked procedure:
+1. Create a new transform buffer to record to using the "Buffer" combo box.
+1. Select the transforms to record using the "Transform Selection(s)" combo box.
+1. To begin recording the transforms, press the "Start" button. The status will change from "Waiting" to "Recording" if the transform recording has been successfully started.
+1. To stop recording the transfroms, press the "Stop" button. The status will change from "Recording" to "Waiting" if the transform recording has been successfully stopped.
+1. To save the recorded transforms, press the "Save" button. The procedure will be saved in the XML file format specified below.
+1. To clear the buffer of recorded transforms, press the "Clear" button.
+
+### To add messages to a tracked procedure:
+1. Begin recording a tracked procedure, as described above.
+1. To add a message, press the "Add Message" button, and enter the name of the message. The message will be recorded at the time the "Add Message" button was pressed.
+1. To remove a message, select the desired message. Press the "Remove Message" button.
+1. To clear all messages, press the "Clear Messages button.
