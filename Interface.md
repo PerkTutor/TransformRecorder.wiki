@@ -1,4 +1,4 @@
-https://f.cloud.github.com/assets/3238050/1140911/64380eec-1ca8-11e3-8f39-1dfc7488a818.jpg
+![Transform Recorder GUI](https://f.cloud.github.com/assets/3238050/1140911/64380eec-1ca8-11e3-8f39-1dfc7488a818.jpg)
 
 ### Display:
 
