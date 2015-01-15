@@ -3,7 +3,7 @@
 1. Select the transforms to record using the "Transform Selection(s)" combo box.
 1. To begin recording the transforms, press the "Start" button. The status will change from "Waiting" to "Recording" if the transform recording has been successfully started.
 1. To stop recording the transfroms, press the "Stop" button. The status will change from "Recording" to "Waiting" if the transform recording has been successfully stopped.
-1. To save the recorded transforms, press the "Save" button. The procedure will be saved in the [saved procedure XML file format](https://github.com/PerkTutor/TransformRecorder/wiki/File-Formats).
+1. To save the recorded transforms, press the "Export" button. The procedure will be saved in the [saved procedure XML file format](https://github.com/PerkTutor/TransformRecorder/wiki/File-Formats).
 1. To clear the buffer of recorded transforms, press the "Clear" button.
 
 ### To add messages to a tracked procedure:
